@@ -118,9 +118,30 @@ Args:
     r: range of the start of the echo (bottom range) in m.
 
 Returns:
-    echo length in m (``inf`` for grazing incidence).)doc";
+    echo length in m (``inf`` for grazing incidence).
 
-static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_functions_majority_filter = R"doc()doc";
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_functions_majority_filter =
+R"doc(1D majority filter on a binary mask (range or ping direction).
+
+A sample becomes set when at least ``fraction`` of a centered window
+of width ``window`` is set. This removes isolated detections and fills
+small holes (the separable equivalent of ESP3's ``filter2(ones(win,
+k), ...)``). Implemented with a prefix sum, O(n).
+
+Args:
+    mask: Input binary mask (non-zero = set).
+    window: Window width (clamped to >= 1).
+    fraction: Required fraction of set samples in the window (0..1).
+
+Template Args:
+    t_xtensor_1d_in: 1D integer tensor type of the input mask.
+
+Returns:
+    ``xt::xtensor<uint8_t, 1>`` of the same length (1 = set).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_functions_majority_filter_2 =
 R"doc(1D majority filter on a binary mask (range or ping direction).
@@ -139,7 +160,9 @@ Template Args:
     t_xtensor_1d_in: 1D integer tensor type of the input mask.
 
 Returns:
-    ``xt::xtensor<uint8_t, 1>`` of the same length (1 = set).)doc";
+    ``xt::xtensor<uint8_t, 1>`` of the same length (1 = set).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_functions_range_mask = R"doc()doc";
 

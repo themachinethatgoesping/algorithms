@@ -55,7 +55,9 @@ R"doc(Construct a new sample location object (initialize all tensors using
 the specified shape (empty))
 
 Args:
-    shape: shape of the internal tensors)doc";
+    shape: shape of the internal tensors
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datastructures_XYZ_XYZ_3 =
 R"doc(Construct a new XYZ object
@@ -63,7 +65,16 @@ R"doc(Construct a new XYZ object
 Args:
     x: in m, positive forward
     y: in m, positive starboard
-    z: in m, positive downwards)doc";
+    z: in m, positive downwards
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datastructures_XYZ_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datastructures_XYZ_check_shape = R"doc()doc";
 
@@ -76,7 +87,25 @@ Args:
     vector: of XYZ objects
 
 Returns:
-    XYZ<1>)doc";
+    XYZ<1>
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datastructures_XYZ_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datastructures_XYZ_from_stream = R"doc()doc";
 
@@ -86,7 +115,39 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datas
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datastructures_XYZ_get_minmax_z = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datastructures_XYZ_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datastructures_XYZ_operator_eq = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datastructures_XYZ_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datastructures_XYZ_printer = R"doc()doc";
 
@@ -96,13 +157,17 @@ R"doc(Rotate the XYZ object using a Rotation
 The rotation matrix is computed once and applied to every sample.
 
 Args:
-    rotation: orientation to apply)doc";
+    rotation: orientation to apply
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datastructures_XYZ_rotate_2 =
 R"doc(Rotate the XYZ object using a quaternion
 
 Args:
-    q: quaternion)doc";
+    q: quaternion
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datastructures_XYZ_rotate_3 =
 R"doc(Rotate the XYZ object using yaw, pitch, roll in °
@@ -110,11 +175,29 @@ R"doc(Rotate the XYZ object using yaw, pitch, roll in °
 Args:
     yaw: in °
     pitch: in °
-    roll: in °)doc";
+    roll: in °
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datastructures_XYZ_shape = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datastructures_XYZ_size = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datastructures_XYZ_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datastructures_XYZ_to_latlon = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_datastructures_XYZ_to_stream = R"doc()doc";
 

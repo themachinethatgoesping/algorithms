@@ -43,9 +43,8 @@
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_resample_soundvelocityprofile =
 R"doc(Return a copy of ``svp`` with fewer depth/sound-speed knots, chosen so
-that raytracing
-       through the simplified profile stays close to the original
-       while traversing fewer layers.
+that raytracing through the simplified profile stays close to the
+original while traversing fewer layers.
 
 Exactly one of the three targets must be set:
   - ``max_sound_speed_error_in_meters_per_second`` : Douglas-Peucker
@@ -82,34 +81,42 @@ Args:
                            error (default 8).
 
 Returns:
-    simplified SoundVelocityProfile (metadata preserved).)doc";
+    simplified SoundVelocityProfile (metadata preserved).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_svpresampling_detail_douglas_peucker_c =
 R"doc(Douglas-Peucker on c(z): keep[i]=true for knots to retain (endpoints
-always kept).)doc";
+always kept).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_svpresampling_detail_greedy_raytrace =
 R"doc(Bottom-up greedy knot removal ranked by raytracing error. The knots at
-index 0,
-       ``protected_index`` (the launch-depth knot) and n-1 are never
-       removed. Stops when removing the next knot would push the
-       summed error past ``max_error,`` or when ``target_entries``
-       knots remain. ``max_error`` <= 0 disables the error stop;
-       ``target_entries`` == 0 disables the count stop.)doc";
+index 0, ``protected_index`` (the launch-depth knot) and n-1 are never
+removed. Stops when removing the next knot would push the summed error
+past ``max_error,`` or when ``target_entries`` knots remain.
+``max_error`` <= 0 disables the error stop; ``target_entries`` == 0
+disables the count stop.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_svpresampling_detail_segment_error =
 R"doc(Raytracing error (m) introduced by approximating knots [L..R] with the
-straight segment
-       (L,R). Traces from z[L] over a spread of ray parameters through
-       the exact profile vs the two-knot linear segment down to
-       min(z[R], max_depth) and returns the worst of |d horizontal
-       offset| and |d one-way-time| * (sound speed at the target).
-       Segments that a beam launched at ``launch_depth`` never
-       traverses (entirely above it) contribute nothing.)doc";
+straight segment (L,R). Traces from z[L] over a spread of ray
+parameters through the exact profile vs the two-knot linear segment
+down to min(z[R], max_depth) and returns the worst of |d horizontal
+offset| and |d one-way-time| * (sound speed at the target). Segments
+that a beam launched at ``launch_depth`` never traverses (entirely
+above it) contribute nothing.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_svpresampling_detail_subset =
 R"doc(Build a SoundVelocityProfile from the kept knots of (z, c), copying
-metadata from ``meta.``)doc";
+metadata from ``meta.``
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_svpresampling_detail_to_vector = R"doc()doc";
 

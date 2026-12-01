@@ -60,7 +60,9 @@ Template Args:
     t_xtensor_weight: The type of the 1D xtensor for weights.
 
 Returns:
-    The weighted median as a single scalar value.)doc";
+    The weighted median as a single scalar value.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_pointprocessing_functions_weighted_median_2 = R"doc()doc";
 

@@ -74,7 +74,9 @@ Template Args:
     t_xtensor_1d: Type of the 1D tensor (samples).
 
 Returns:
-    A 2D tensor with the sidelobe correction applied.)doc";
+    A 2D tensor with the sidelobe correction applied.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_amplitudecorrection_functions_compute_nanmean_across_beams =
 R"doc(Compute the mean value across all beams for each sample position,
@@ -102,7 +104,9 @@ Template Args:
 
 Returns:
     A 1D tensor of shape (n_samples) with the NaN-aware mean across
-    beams.)doc";
+    beams.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_amplitudecorrection_functions_compute_nanmedian_across_beams =
 R"doc(Compute the median value across all beams for each sample position,
@@ -134,7 +138,9 @@ Template Args:
 
 Returns:
     A 1D tensor of shape (n_samples) with the NaN-aware median across
-    beams.)doc";
+    beams.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_amplitudecorrection_functions_compute_reference_nanmean =
 R"doc(Compute a reference level as the NaN-aware mean of all elements in a
@@ -155,7 +161,9 @@ Template Args:
     t_xtensor_2d: Type of the 2D tensor.
 
 Returns:
-    The NaN-aware mean of all elements as a scalar.)doc";
+    The NaN-aware mean of all elements as a scalar.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_amplitudecorrection_functions_compute_reference_nanpercentile =
 R"doc(Compute a reference level as a NaN-aware percentile of all elements in
@@ -178,7 +186,9 @@ Template Args:
     t_xtensor_2d: Type of the 2D tensor.
 
 Returns:
-    The NaN-aware percentile of all elements as a scalar.)doc";
+    The NaN-aware percentile of all elements as a scalar.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_amplitudecorrection_functions_inplace_wci_sidelobe_correction =
 R"doc(Inplace apply SRSN sidelobe correction to a WCI tensor.
@@ -204,7 +214,9 @@ Args:
 
 Template Args:
     t_xtensor_2d: Type of the 2D tensor (beams x samples).
-    t_xtensor_1d: Type of the 1D tensor (samples).)doc";
+    t_xtensor_1d: Type of the 1D tensor (samples).
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

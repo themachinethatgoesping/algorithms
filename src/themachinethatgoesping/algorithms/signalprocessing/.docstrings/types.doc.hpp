@@ -1,4 +1,4 @@
-//sourcehash: d65b908e6a62f3de6ebb80107accc6e9caa7611eb233cb3b1c09b28f5cb9d1a8
+//sourcehash: 552e522231a91aa7c55e8216a5879e7cc2b7b32f2a402d2f11782f2a65bba1d1
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -41,7 +41,6 @@
 #endif
 
 
-static const char *mkd_doc__unnamed_class_at_themachinethatgoesping_algorithms_signalprocessing_types_hpp_58_67 = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_types_t_TxSignalType = R"doc()doc";
 

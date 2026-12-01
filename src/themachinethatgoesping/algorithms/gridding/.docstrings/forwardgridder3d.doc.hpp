@@ -61,9 +61,18 @@ Args:
     max_z: largest z value that must be contained within the grid
     xbase: x base position of the grid, by default 0.0
     ybase: y base position of the grid, by default 0.0
-    zbase: z base position of the grid, by default 0.0)doc";
+    zbase: z base position of the grid, by default 0.0
 
-static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_STREAM_DEFAULT_TOFROM_BINARY_FUNCTIONS = R"doc()doc";
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_ForwardGridder3D_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_border_xmax = R"doc()doc";
 
@@ -77,6 +86,22 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGri
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_border_zmin = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_from_data =
 R"doc(Create gridder with resolution "res" xmin,xmax,ymin,ymax,zmin,zmax are
 determined to exactly contain the given data vectors (sx,sy,sz)
@@ -88,7 +113,9 @@ Args:
     sz: array with z data
 
 Returns:
-    ForwardGridder3D object)doc";
+    ForwardGridder3D object
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_from_res =
 R"doc(Create gridder setting xres,yres and zres to "res"
@@ -103,7 +130,9 @@ Args:
     max_z: largest z value that must be contained within the grid
 
 Returns:
-    ForwardGridder3D object)doc";
+    ForwardGridder3D object
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_from_stream = R"doc()doc";
 
@@ -124,7 +153,9 @@ R"doc(Create empty grid images
 
 Returns:
     std::tuple<xt::xtensor<t_float, 3>, xt::xtensor<t_float, 3>>
-        image_values, image_weights)doc";
+    image_values, image_weights
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_get_extent = R"doc()doc";
 
@@ -149,7 +180,9 @@ Template Args:
 
 Returns:
     std::tuple<t_float, t_float, t_float, t_float, t_float, t_float>
-        (xmin,xmax,ymin,ymax,zmin,zmax))doc";
+    (xmin,xmax,ymin,ymax,zmin,zmax)
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_get_nx = R"doc()doc";
 
@@ -213,6 +246,23 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGri
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_group_blocks = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_interpolate_block_mean =
 R"doc(Interpolate 3D points onto 3d images using block mean interpolation
 
@@ -227,7 +277,9 @@ Template Args:
 
 Returns:
     std::tuple<xt::xtensor<t_float, 3>, xt::xtensor<t_float, 3>>
-        image_values, image_weights)doc";
+    image_values, image_weights
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_interpolate_block_mean_inplace =
 R"doc(Interpolate 3D points onto 3d images using block mean interpolation
@@ -242,7 +294,9 @@ Args:
     image_weights: Image with weights will be edited inplace
 
 Template Args:
-    T_vector:)doc";
+    T_vector:
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_interpolate_weighted_mean =
 R"doc(Interpolate 3D points onto 3d images using weighted mean interpolation
@@ -258,7 +312,9 @@ Template Args:
 
 Returns:
     std::tuple<xt::xtensor<t_float, 3>, xt::xtensor<t_float, 3>>
-        image_values, image_weights)doc";
+    image_values, image_weights
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_interpolate_weighted_mean_inplace =
 R"doc(Interpolate 3D points onto 3d images using weighted mean interpolation
@@ -273,7 +329,9 @@ Args:
     image_weights: Image with weights will be edited inplace
 
 Template Args:
-    T_vector:)doc";
+    T_vector:
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_nx = R"doc()doc";
 
@@ -283,7 +341,36 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGri
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_operator_eq = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_printer = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_gridding_ForwardGridder3D_to_stream = R"doc()doc";
 

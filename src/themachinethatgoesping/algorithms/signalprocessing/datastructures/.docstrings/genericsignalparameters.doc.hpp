@@ -47,13 +47,23 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_da
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_datastructures_GenericSignalParameters_GenericSignalParameters_2 =
 R"doc(Constructor.
+
 Args:
     center_frequency: The center frequency of the signal in Hz.
     bandwidth: The bandwidth of the signal in Hz.
     effective_pulse_duration: The effective pulse duration of the
-                              signal in seconds.)doc";
+                              signal in seconds.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_datastructures_GenericSignalParameters_bandwidth = R"doc(Bandwidth of the signal in Hz.)doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_datastructures_GenericSignalParameters_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_datastructures_GenericSignalParameters_binary_size = R"doc()doc";
 
@@ -61,13 +71,32 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_da
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_datastructures_GenericSignalParameters_effective_pulse_duration = R"doc(Effective pulse duration of the signal in seconds.)doc";
 
+static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_datastructures_GenericSignalParameters_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_datastructures_GenericSignalParameters_from_stream =
 R"doc(Read GenericSignalParameters from a stream.
+
 Args:
     is: The input stream.
 
 Returns:
-    The read GenericSignalParameters object.)doc";
+    The read GenericSignalParameters object.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_datastructures_GenericSignalParameters_get_bandwidth = R"doc()doc";
 
@@ -77,21 +106,59 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_da
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_datastructures_GenericSignalParameters_get_tx_signal_type = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_datastructures_GenericSignalParameters_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_datastructures_GenericSignalParameters_operator_eq =
 R"doc(Equality operator.
+
 Args:
     rhs: The right-hand side of the operator.
 
 Returns:
-    True if the objects are equal, false otherwise.)doc";
+    True if the objects are equal, false otherwise.
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_datastructures_GenericSignalParameters_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_datastructures_GenericSignalParameters_printer =
 R"doc(Get the ObjectPrinter for GenericSignalParameters.
+
 Args:
     float_precision: The precision for floating-point values.
 
 Returns:
-    The ObjectPrinter.)doc";
+    The ObjectPrinter.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_datastructures_GenericSignalParameters_set_bandwidth = R"doc()doc";
 
@@ -103,10 +170,27 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_da
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_datastructures_GenericSignalParameters_signal_type = R"doc(Signal type)doc";
 
+static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_datastructures_GenericSignalParameters_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_algorithms_signalprocessing_datastructures_GenericSignalParameters_to_stream =
 R"doc(Write GenericSignalParameters to a stream.
+
 Args:
-    os: The output stream.)doc";
+    os: The output stream.
+
+)doc";
 
 
 #if defined(__GNUG__)

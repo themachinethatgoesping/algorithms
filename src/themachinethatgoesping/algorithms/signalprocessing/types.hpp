@@ -5,8 +5,6 @@
 
 #include <array>
 
-#include <magic_enum/magic_enum.hpp>
-
 #include <themachinethatgoesping/tools/classhelper/option_frozen.hpp>
 
 namespace themachinethatgoesping {
@@ -55,6 +53,7 @@ using o_TxSignalType = themachinethatgoesping::tools::classhelper::OptionFrozen<
 } // namespace algorithms
 } // namespace themachinethatgoesping
 
+// IGNORE_DOC:mkd_doc_OptionFrozen
 extern template class themachinethatgoesping::tools::classhelper::OptionFrozen<
     themachinethatgoesping::algorithms::signalprocessing::types::t_TxSignalType,
     themachinethatgoesping::algorithms::signalprocessing::types::t_TxSignalType_values.size(),

@@ -62,7 +62,9 @@ Template Args:
     t_xtensor_1d: Type of the 1D tensor.
 
 Returns:
-    A 2D tensor with the applied beam and sample corrections.)doc";
+    A 2D tensor with the applied beam and sample corrections.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_amplitudecorrection_functions_apply_beam_sample_correction_loop = R"doc()doc";
 
@@ -95,7 +97,9 @@ Template Args:
     t_xtensor_1d: Type of the 1D tensor.
 
 Returns:
-    A 2D tensor with the applied corrections.)doc";
+    A 2D tensor with the applied corrections.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_amplitudecorrection_functions_apply_beam_sample_correction_xsimd = R"doc()doc";
 
@@ -140,7 +144,9 @@ Args:
 
 Template Args:
     t_xtensor_2d: Type of the 2D tensor.
-    t_xtensor_1d: Type of the 1D tensor.)doc";
+    t_xtensor_1d: Type of the 1D tensor.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_amplitudecorrection_functions_inplace_sample_correction = R"doc()doc";
 
@@ -171,7 +177,9 @@ Args:
 
 Template Args:
     t_xtensor_2d: Type of the 2D tensor.
-    t_xtensor_1d: Type of the 1D tensor.)doc";
+    t_xtensor_1d: Type of the 1D tensor.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_amplitudecorrection_functions_inplace_system_offset = R"doc()doc";
 

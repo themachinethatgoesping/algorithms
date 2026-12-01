@@ -67,14 +67,40 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytr
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_BeamDirections_BeamDirections_2 =
 R"doc(Construct from per-beam unit pointing vectors.
+
 Args:
     directions: [n_beams, 3] tensor of (forward, starboard, down)
                 components.
 
 Raises:
-    std::runtime_error: if the second dimension is not 3.)doc";
+    std::runtime_error: if the second dimension is not 3.
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_BeamDirections_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_BeamDirections_directions = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_BeamDirections_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_BeamDirections_from_stream = R"doc()doc";
 
@@ -85,7 +111,9 @@ axis.
 Principal value in (-90, 90]; 0 deg means the beam lies in the
 athwartships plane (no fore-aft component). Used to lift a 2-D trace
 back into 3-D:
-  xyz = R_down(beam_azimuth) * (0, horizontal_offset, depth).)doc";
+  xyz = R_down(beam_azimuth) * (0, horizontal_offset, depth).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_BeamDirections_get_beam_direction =
 R"doc(Ship-referenced unit pointing vector (forward, starboard, down) of a
@@ -93,8 +121,11 @@ single beam.
 
 Convenience accessor for feeding one beam's direction as the
 concentric initial guess into trace_bistatic_beam.
+
 Args:
-    beam_index: index of the beam.)doc";
+    beam_index: index of the beam.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_BeamDirections_get_beam_pointing_angles_in_degrees =
 R"doc(Signed beam pointing angle (deg): the athwartships launch angle for
@@ -106,32 +137,87 @@ from nadir; its sign follows the port (+) / starboard (-) side of the
 beam. Combined with get_beam_azimuth_angles_in_degrees() it
 reconstructs the full 3-D direction:
   d = R_down(beam_azimuth) * (0, -sin(beam_pointing),
-  cos(beam_pointing)).)doc";
+  cos(beam_pointing)).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_BeamDirections_get_beam_takeoff_angles_in_degrees =
 R"doc(Unsigned beam take-off angle (deg) from nadir (straight down), always
 >= 0.
 
-0 deg is nadir, 90 deg is horizontal. Equals |beam pointing angle|.)doc";
+0 deg is nadir, 90 deg is horizontal. Equals |beam pointing angle|.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_BeamDirections_get_directions =
 R"doc(Per-beam ship-referenced unit pointing vectors [n_beams, 3] =
-(forward, starboard, down).)doc";
+(forward, starboard, down).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_BeamDirections_get_number_of_beams = R"doc(Number of beams stored.)doc";
 
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_BeamDirections_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_BeamDirections_operator_eq = R"doc(Equality comparison.)doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_BeamDirections_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_BeamDirections_printer = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_BeamDirections_set =
 R"doc(Set the per-beam unit pointing vectors.
+
 Args:
     directions: [n_beams, 3] tensor of (forward, starboard, down)
                 components.
 
 Raises:
-    std::runtime_error: if the second dimension is not 3.)doc";
+    std::runtime_error: if the second dimension is not 3.
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_BeamDirections_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_BeamDirections_to_stream = R"doc()doc";
 
@@ -154,7 +240,9 @@ Args:
     down: down (z) component.
 
 Returns:
-    {pointing_angle_in_degrees, azimuth_in_degrees}.)doc";
+    {pointing_angle_in_degrees, azimuth_in_degrees}.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_compute_beam_directions =
 R"doc(Compute the ship-referenced pointing direction of every beam.
@@ -184,15 +272,17 @@ Args:
 
 Returns:
     BeamDirections with one ship-referenced unit pointing vector per
-    beam.)doc";
+    beam.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_correct_steering_angle_for_surface_sound_speed =
 R"doc(Scalar overload of correct_steering_angles_for_surface_sound_speed.
 
+See also:
+    correct_steering_angles_for_surface_sound_speed
 
-$See also:
-
-correct_steering_angles_for_surface_sound_speed)doc";
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_correct_steering_angles_for_surface_sound_speed =
 R"doc(Snell correction of a beam steering angle for a changed surface sound
@@ -219,7 +309,9 @@ Args:
                                                         speed.
 
 Returns:
-    corrected steering angles (deg).)doc";
+    corrected steering angles (deg).
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

@@ -57,7 +57,9 @@ Template Args:
     t_float: The floating-point type used for the calculations.
 
 Returns:
-    The approximated range factor.)doc";
+    The approximated range factor.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_amplitudecorrection_functions_approximate_ranges =
 R"doc(Approximates the ranges based on the provided sample interval and a
@@ -80,7 +82,9 @@ Template Args:
     t_int: An integer type for sample numbers.
 
 Returns:
-    A 1D tensor containing the approximated ranges.)doc";
+    A 1D tensor containing the approximated ranges.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_amplitudecorrection_functions_approximate_ranges_2 =
 R"doc(Approximates the ranges based on sample interval, a single sound
@@ -103,7 +107,9 @@ Template Args:
                       tools::helper::c_xtensor concept.
 
 Returns:
-    A 1D tensor containing the approximated ranges.)doc";
+    A 1D tensor containing the approximated ranges.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_amplitudecorrection_functions_compute_cw_range_correction =
 R"doc(Computes the continuous wave (CW) range correction.
@@ -132,7 +138,9 @@ Template Args:
                   tools::helper::c_xtensor_1d concept.
 
 Returns:
-    A 1D tensor representing the computed range correction.)doc";
+    A 1D tensor representing the computed range correction.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_amplitudecorrection_functions_compute_cw_range_correction_per_beam =
 R"doc(Computes the per-beam continuous wave (CW) range correction for 2D
@@ -167,7 +175,9 @@ Template Args:
 
 Returns:
     A 2D tensor (beams x samples) representing the computed range
-    correction per beam.)doc";
+    correction per beam.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_amplitudecorrection_functions_get_sample_numbers_plus_half =
 R"doc(Generates a 1D tensor of sample numbers incremented by half. (used for
@@ -190,7 +200,10 @@ Template Args:
 Returns:
     A 1D tensor of sample numbers incremented by half.
 
-@note The template parameter must be a 1D tensor.)doc";
+Note:
+    The template parameter must be a 1D tensor.
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

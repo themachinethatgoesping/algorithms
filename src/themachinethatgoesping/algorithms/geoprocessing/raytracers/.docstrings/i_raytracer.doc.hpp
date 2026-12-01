@@ -45,7 +45,30 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytr
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_I_Raytracer = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_class_name = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_from_stream = R"doc()doc";
 
@@ -55,6 +78,23 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytr
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_get_sensor_orientation_quat_ypr = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_name = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_not_implemented = R"doc()doc";
@@ -63,6 +103,21 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytr
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_operator_eq = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_printer = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_sensor_location = R"doc(Location/Orientation of the senor)doc";
@@ -70,6 +125,20 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytr
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_sensor_orientation_quat = R"doc(Quaternion describing the orientation of the sensor)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_set_sensor_location = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_to_stream = R"doc()doc";
 
@@ -84,7 +153,9 @@ Args:
     crosstrack_angle: Across track angle in °
 
 Returns:
-    datastructures::RaytraceResults<1>)doc";
+    datastructures::RaytraceResults<1>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_trace_beam_2 =
 R"doc(Trace the sample locations of a single beam.
@@ -99,7 +170,9 @@ Args:
     crosstrack_angle: Across track angle in °
 
 Returns:
-    datastructures::RaytraceResults<1>)doc";
+    datastructures::RaytraceResults<1>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_trace_point =
 R"doc(Trace the location of a single point.
@@ -110,7 +183,9 @@ Args:
     crosstrack_angle: Across track angle in °
 
 Returns:
-    datastructures::RaytraceResult)doc";
+    datastructures::RaytraceResult
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_trace_points =
 R"doc(Trace the location of a set of points.
@@ -122,7 +197,9 @@ Args:
     mp_cores: Number of cores to use for parallelization
 
 Returns:
-    datastructures::RaytraceResult)doc";
+    datastructures::RaytraceResult
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_trace_points_2 =
 R"doc(Trace the location of a set of points.
@@ -132,10 +209,13 @@ Args:
     mp_cores: Number of cores to use for parallelization
 
 Returns:
-    datastructures::RaytraceResult)doc";
+    datastructures::RaytraceResult
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_trace_swath =
 R"doc(Trace the sample locations of a multiple beams in a swath.
+
 Note: a 2d Array for sample numbers is expected where the first
       dimension is the beam and the
 second dimension is the sample number. The beam dimension must be the
@@ -150,10 +230,13 @@ Args:
     mp_cores: Number of cores to use for parallelization
 
 Returns:
-    datastructures::RaytraceResults<2>)doc";
+    datastructures::RaytraceResults<2>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_I_Raytracer_trace_swath_2 =
 R"doc(Trace the sample locations of a multiple beams in a swath.
+
 Note: The number of beams is controlled by the dimension of
       crosstrack_angles
 
@@ -168,7 +251,9 @@ Args:
     mp_cores: Number of cores to use for parallelization
 
 Returns:
-    datastructures::RaytraceResults<2>)doc";
+    datastructures::RaytraceResults<2>
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

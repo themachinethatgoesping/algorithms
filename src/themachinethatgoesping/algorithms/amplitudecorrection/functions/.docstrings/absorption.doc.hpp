@@ -57,7 +57,9 @@ Args:
     pH: // pH
 
 Returns:
-    double)doc";
+    double
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_amplitudecorrection_functions_calc_sound_velocity =
 R"doc(Compute the speed of sound in seawater using the TEOS-10 library
@@ -70,7 +72,9 @@ Args:
     longitude: 
 
 Returns:
-    double)doc";
+    double
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_amplitudecorrection_functions_its90_to_its68 =
 R"doc(Convert temperature_c from ITS-68 to ITS-90
@@ -79,7 +83,9 @@ Args:
     T90: 
 
 Returns:
-    double)doc";
+    double
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

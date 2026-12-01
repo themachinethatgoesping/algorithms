@@ -53,7 +53,9 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_BottomDetector_BottomDetector_2 =
 R"doc(Construct a detector with explicit parameters (convenient as a Python
-named-parameter constructor since every argument has a default).)doc";
+named-parameter constructor since every argument has a default).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_BottomDetector_add_ping =
 R"doc(Add one ping of Sv data (dB).
@@ -72,7 +74,9 @@ Args:
     beamwidth_deg: beam aperture (deg) for the echo-length filter.
 
 Template Args:
-    t_xtensor_1d: 1D tensor type holding the Sv samples (dB).)doc";
+    t_xtensor_1d: 1D tensor type holding the Sv samples (dB).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_BottomDetector_advance = R"doc()doc";
 
@@ -98,7 +102,9 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_BottomDetector_get_bottom_backscatter =
 R"doc(Surface backscatter (dB) at the detected bottom per added ping (NaN
-where none).)doc";
+where none).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_BottomDetector_incidence_angle_deg = R"doc(incidence angle (deg) for the echo-length filter)doc";
 
@@ -107,6 +113,8 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_
 static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_BottomDetector_interpolate_gaps = R"doc(interpolate the bottom across short invalid gaps)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_BottomDetector_make_config = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_BottomDetector_mask = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_BottomDetector_mask_fill_fraction = R"doc(majority-filter fill fraction (0..1))doc";
 
@@ -124,7 +132,9 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_BottomDetector_operator_eq =
 R"doc(Equality compares the configuration parameters only (not the buffered
-pings).)doc";
+pings).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_echogramprocessing_BottomDetector_outlier_threshold = R"doc(outlier threshold in multiples of the MAD)doc";
 

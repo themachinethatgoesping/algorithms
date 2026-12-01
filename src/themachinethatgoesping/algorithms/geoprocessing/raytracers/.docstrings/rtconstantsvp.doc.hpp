@@ -48,20 +48,79 @@ R"doc(Construct a new RTConstantSVP object
 
 Args:
     sensor_location: Orientation and depth of the echo sounder
-    sound_velocity: Sound velocity in m/s)doc";
+    sound_velocity: Sound velocity in m/s
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_RTConstantSVP_RTConstantSVP_2 =
 R"doc(Construct a new RTConstantSVP object from a base raytracer object
 leaving sound velocity uninitialized (for reading from stream)
 
 Args:
-    raytracer: base raytracer object)doc";
+    raytracer: base raytracer object
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_RTConstantSVP_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_RTConstantSVP_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_RTConstantSVP_from_stream = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_RTConstantSVP_get_sound_velocity = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_RTConstantSVP_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_RTConstantSVP_operator_eq = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_RTConstantSVP_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_RTConstantSVP_printer = R"doc()doc";
 
@@ -80,7 +139,9 @@ Args:
     scale_time: known target two way travel time
 
 Returns:
-    datastructures::RaytraceResults<1>)doc";
+    datastructures::RaytraceResults<1>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_RTConstantSVP_scale_beam_2 =
 R"doc(Compute the sample locations of a single beam by scaling between the
@@ -94,7 +155,9 @@ Args:
     scale_time: known target two way travel time
 
 Returns:
-    datastructures::RaytraceResults<1>)doc";
+    datastructures::RaytraceResults<1>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_RTConstantSVP_scale_swath =
 R"doc(Compute the sample locations of a swath by scaling between the
@@ -109,13 +172,29 @@ Args:
     mp_cores: number of cores to use for parallelization
 
 Returns:
-    datastructures::RaytraceResults<1>)doc";
+    datastructures::RaytraceResults<1>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_RTConstantSVP_set_sound_velocity = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_RTConstantSVP_sound_velocity = R"doc(sound velocity in m/s)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_RTConstantSVP_sound_velocity_2 = R"doc(sound velocity in m/s divided by 2 (for 2 way travel time))doc";
+
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_RTConstantSVP_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers_RTConstantSVP_to_stream = R"doc()doc";
 

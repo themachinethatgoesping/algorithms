@@ -62,7 +62,9 @@ Args:
                linear spacing
 
 Returns:
-    coordinates: xtensor array of uniformly spaced grid coordinates)doc";
+    coordinates: xtensor array of uniformly spaced grid coordinates
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop
