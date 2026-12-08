@@ -28,7 +28,7 @@ I_MBESRawDetectionInfos::I_MBESRawDetectionInfos()  = default;
 I_MBESRawDetectionInfos::~I_MBESRawDetectionInfos() = default;
 
 // --------------------------- information per transmission ----------------------------
-double I_MBESRawDetectionInfos::get_ref_pingtime()
+double I_MBESRawDetectionInfos::get_ref_ping_timestamp() const
 {
     throw_not_implemented(__func__);
 }
@@ -77,11 +77,11 @@ size_t I_MBESRawDetectionInfos::get_number_of_sectors()
 xt::xtensor<double, 1> I_MBESRawDetectionInfos::get_sector_tx_times()
 {
     const auto   tx_time_delays = get_sector_tx_time_delays();
-    const double ref_pingtime   = get_ref_pingtime();
+    const double ref_ping_timestamp   = get_ref_ping_timestamp();
 
     auto tx_times = xt::xtensor<double, 1>::from_shape({ tx_time_delays.size() });
     for (size_t i = 0; i < tx_times.size(); ++i)
-        tx_times.unchecked(i) = double(tx_time_delays.unchecked(i)) + ref_pingtime;
+        tx_times.unchecked(i) = double(tx_time_delays.unchecked(i)) + ref_ping_timestamp;
 
     return tx_times;
 }
@@ -170,7 +170,7 @@ std::vector<std::vector<size_t>> I_MBESRawDetectionInfos::get_beam_numbers_per_t
 }
 
 // --------------------------- feature availability -----------------------------
-bool I_MBESRawDetectionInfos::has_ref_pingtime() const { return false; }
+bool I_MBESRawDetectionInfos::has_ref_ping_timestamp() const { return false; }
 bool I_MBESRawDetectionInfos::has_ref_pose() const { return false; }
 bool I_MBESRawDetectionInfos::has_surface_sound_speed() const { return false; }
 bool I_MBESRawDetectionInfos::has_sector_beam_numbers() const { return false; }
@@ -195,7 +195,7 @@ tools::classhelper::ObjectPrinter I_MBESRawDetectionInfos::__printer__(
 
     // only calls const has_ functions (const-safe); the raw getters are non-const
     const std::vector<std::pair<std::string, bool (I_MBESRawDetectionInfos::*)() const>> features = {
-        { "ref_pingtime", &I_MBESRawDetectionInfos::has_ref_pingtime },
+        { "ref_ping_timestamp", &I_MBESRawDetectionInfos::has_ref_ping_timestamp },
         { "ref_pose", &I_MBESRawDetectionInfos::has_ref_pose },
         { "surface_sound_speed", &I_MBESRawDetectionInfos::has_surface_sound_speed },
         { "sector_beam_numbers", &I_MBESRawDetectionInfos::has_sector_beam_numbers },

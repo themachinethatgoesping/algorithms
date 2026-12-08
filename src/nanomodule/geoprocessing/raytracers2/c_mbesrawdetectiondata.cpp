@@ -34,9 +34,9 @@ void init_c_mbesrawdetectiondata(nanobind::module_& m)
         .def("__eq__", &MBESRawDetectionData::operator==, nb::arg("other"))
 
         // --- setters ---
-        .def("set_ref_pingtime",
-             &MBESRawDetectionData::set_ref_pingtime,
-             DOC_MBESRawDetectionData(set_ref_pingtime),
+        .def("set_ref_ping_timestamp",
+             &MBESRawDetectionData::set_ref_ping_timestamp,
+             DOC_MBESRawDetectionData(set_ref_ping_timestamp),
              nb::arg("value"))
         .def("set_ref_pose",
              &MBESRawDetectionData::set_ref_pose,

@@ -136,7 +136,7 @@ xt::xtensor<t_value, 1> select_soundings(const xt::xtensor<t_value, 1>&  values,
                                          const pingtools::BeamSelection& bs)
 {
     const auto& beam_numbers = bs.get_beam_numbers();
-    auto        result = xt::xtensor<t_value, 1>::from_shape({ beam_numbers.size() });
+    auto        result       = xt::xtensor<t_value, 1>::from_shape({ beam_numbers.size() });
     for (size_t i = 0; i < beam_numbers.size(); ++i)
         result.unchecked(i) = values.unchecked(beam_numbers[i]);
     return result;
@@ -145,11 +145,11 @@ xt::xtensor<t_value, 1> select_soundings(const xt::xtensor<t_value, 1>&  values,
 } // namespace
 
 // --------------------------- interface getters --------------------------------
-double MBESRawDetectionData::get_ref_pingtime()
+double MBESRawDetectionData::get_ref_ping_timestamp() const
 {
-    if (!_ref_pingtime)
+    if (!_ref_ping_timestamp)
         throw_not_implemented(__func__);
-    return *_ref_pingtime;
+    return *_ref_ping_timestamp;
 }
 
 navigation::datastructures::SensorPose MBESRawDetectionData::get_ref_pose()
@@ -235,7 +235,7 @@ xt::xtensor<size_t, 1> MBESRawDetectionData::get_soundings_sector_numbers(
 // --------------------------- equality -----------------------------------------
 bool MBESRawDetectionData::operator==(const MBESRawDetectionData& other) const
 {
-    return _ref_pingtime == other._ref_pingtime && _ref_pose == other._ref_pose &&
+    return _ref_ping_timestamp == other._ref_ping_timestamp && _ref_pose == other._ref_pose &&
            _surface_sound_speed == other._surface_sound_speed &&
            opt_xtensor_equal(_sector_beam_numbers, other._sector_beam_numbers) &&
            opt_xtensor_equal(_sector_tx_time_delays, other._sector_tx_time_delays) &&
@@ -252,7 +252,7 @@ bool MBESRawDetectionData::operator==(const MBESRawDetectionData& other) const
 MBESRawDetectionData MBESRawDetectionData::from_stream(std::istream& is)
 {
     MBESRawDetectionData data;
-    data._ref_pingtime                   = read_opt_scalar<double>(is);
+    data._ref_ping_timestamp                   = read_opt_scalar<double>(is);
     data._ref_pose                       = read_opt_pose(is);
     data._surface_sound_speed            = read_opt_scalar<float>(is);
     data._sector_beam_numbers            = read_opt_xtensor<size_t>(is);
@@ -269,7 +269,7 @@ MBESRawDetectionData MBESRawDetectionData::from_stream(std::istream& is)
 
 void MBESRawDetectionData::to_stream(std::ostream& os) const
 {
-    write_opt_scalar(os, _ref_pingtime);
+    write_opt_scalar(os, _ref_ping_timestamp);
     write_opt_pose(os, _ref_pose);
     write_opt_scalar(os, _surface_sound_speed);
     write_opt_xtensor(os, _sector_beam_numbers);
@@ -292,8 +292,8 @@ tools::classhelper::ObjectPrinter MBESRawDetectionData::__printer__(
         this->class_name(), float_precision, superscript_exponents);
 
     printer.register_section("Transmission reference");
-    if (_ref_pingtime)
-        printer.register_value("ref_pingtime", *_ref_pingtime, "s");
+    if (_ref_ping_timestamp)
+        printer.register_value("ref_ping_timestamp", *_ref_ping_timestamp, "s");
     if (_surface_sound_speed)
         printer.register_value("surface_sound_speed", *_surface_sound_speed, "m/s");
 
@@ -306,11 +306,10 @@ tools::classhelper::ObjectPrinter MBESRawDetectionData::__printer__(
             std::vector<float>(_sector_tx_time_delays->begin(), _sector_tx_time_delays->end()),
             "s");
     if (_sector_tx_steering_angles)
-        printer.register_container(
-            "sector_tx_steering_angles",
-            std::vector<float>(_sector_tx_steering_angles->begin(),
-                               _sector_tx_steering_angles->end()),
-            "°");
+        printer.register_container("sector_tx_steering_angles",
+                                   std::vector<float>(_sector_tx_steering_angles->begin(),
+                                                      _sector_tx_steering_angles->end()),
+                                   "°");
 
     printer.register_section("Soundings");
     if (_number_of_soundings)
@@ -323,7 +322,7 @@ tools::classhelper::ObjectPrinter MBESRawDetectionData::__printer__(
 MBESRawDetectionData I_MBESRawDetectionInfos::get_mbesrawdetectiondata()
 {
     MBESRawDetectionData data;
-    data.set_ref_pingtime(get_ref_pingtime());
+    data.set_ref_ping_timestamp(get_ref_ping_timestamp());
     data.set_ref_pose(get_ref_pose());
     data.set_surface_sound_speed(get_surface_sound_speed());
     data.set_sector_beam_numbers(get_sector_beam_numbers());

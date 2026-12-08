@@ -1,4 +1,4 @@
-//sourcehash: eb024c8f05d137b1822f1cfcb228524090d48c586a9fd20be0e8ec69fd45e4c1
+//sourcehash: 93d4a869c42ce74e1f598dde37d7dc7832c5088e7285529cca29e389e259be50
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -78,7 +78,7 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytr
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_MBESRawDetectionData_get_number_of_soundings = R"doc()doc";
 
-static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_MBESRawDetectionData_get_ref_pingtime = R"doc()doc";
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_MBESRawDetectionData_get_ref_ping_timestamp = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_MBESRawDetectionData_get_ref_pose = R"doc()doc";
 
@@ -102,7 +102,7 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytr
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_MBESRawDetectionData_has_number_of_soundings = R"doc()doc";
 
-static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_MBESRawDetectionData_has_ref_pingtime = R"doc()doc";
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_MBESRawDetectionData_has_ref_ping_timestamp = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_MBESRawDetectionData_has_ref_pose = R"doc()doc";
 
@@ -162,7 +162,7 @@ Args:
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_MBESRawDetectionData_printer = R"doc()doc";
 
-static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_MBESRawDetectionData_ref_pingtime = R"doc()doc";
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_MBESRawDetectionData_ref_ping_timestamp = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_MBESRawDetectionData_ref_pose = R"doc()doc";
 
@@ -178,7 +178,7 @@ static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytr
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_MBESRawDetectionData_set_number_of_soundings = R"doc()doc";
 
-static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_MBESRawDetectionData_set_ref_pingtime = R"doc()doc";
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_MBESRawDetectionData_set_ref_ping_timestamp = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_MBESRawDetectionData_set_ref_pose = R"doc()doc";
 

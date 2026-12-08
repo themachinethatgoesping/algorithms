@@ -37,9 +37,9 @@ void add_I_MBESRawDetectionInfos_interface(T_PyClass& cls)
     namespace nb = nanobind;
 
     // --- per transmission ---
-    cls.def("get_ref_pingtime",
-            &T_BaseClass::get_ref_pingtime,
-            DOC_I_MBESRawDetectionInfos(get_ref_pingtime));
+    cls.def("get_ref_ping_timestamp",
+            &T_BaseClass::get_ref_ping_timestamp,
+            DOC_I_MBESRawDetectionInfos(get_ref_ping_timestamp));
     cls.def("get_ref_pose", &T_BaseClass::get_ref_pose, DOC_I_MBESRawDetectionInfos(get_ref_pose));
     cls.def("get_surface_sound_speed",
             &T_BaseClass::get_surface_sound_speed,
@@ -119,9 +119,9 @@ void add_I_MBESRawDetectionInfos_interface(T_PyClass& cls)
             nb::arg("beam_selection"));
 
     // --- feature queries ---
-    cls.def("has_ref_pingtime",
-            &T_BaseClass::has_ref_pingtime,
-            DOC_I_MBESRawDetectionInfos(has_ref_pingtime));
+    cls.def("has_ref_ping_timestamp",
+            &T_BaseClass::has_ref_ping_timestamp,
+            DOC_I_MBESRawDetectionInfos(has_ref_ping_timestamp));
     cls.def("has_ref_pose", &T_BaseClass::has_ref_pose, DOC_I_MBESRawDetectionInfos(has_ref_pose));
     cls.def("has_surface_sound_speed",
             &T_BaseClass::has_surface_sound_speed,

@@ -43,7 +43,7 @@ namespace raytracers2 {
 class MBESRawDetectionData : public I_MBESRawDetectionInfos
 {
     // --- per transmission ---
-    std::optional<double>                                 _ref_pingtime;
+    std::optional<double>                                 _ref_ping_timestamp;
     std::optional<navigation::datastructures::SensorPose> _ref_pose;
     std::optional<float>                                  _surface_sound_speed;
 
@@ -70,7 +70,7 @@ class MBESRawDetectionData : public I_MBESRawDetectionInfos
     bool operator==(const MBESRawDetectionData& other) const;
 
     // --------------------------- setters ------------------------------------------
-    void set_ref_pingtime(double value) { _ref_pingtime = value; }
+    void set_ref_ping_timestamp(double value) { _ref_ping_timestamp = value; }
     void set_ref_pose(navigation::datastructures::SensorPose value) { _ref_pose = value; }
     void set_surface_sound_speed(float value) { _surface_sound_speed = value; }
 
@@ -112,13 +112,13 @@ class MBESRawDetectionData : public I_MBESRawDetectionInfos
     using I_MBESRawDetectionInfos::get_soundings_sector_numbers;
     using I_MBESRawDetectionInfos::get_soundings_two_way_travel_times;
 
-    double                                 get_ref_pingtime() override;
+    double                                 get_ref_ping_timestamp() const override;
     navigation::datastructures::SensorPose get_ref_pose() override;
     float                                  get_surface_sound_speed() override;
 
-    xt::xtensor<size_t, 1> get_sector_beam_numbers() override;
-    xt::xtensor<float, 1>  get_sector_tx_time_delays() override;
-    xt::xtensor<float, 1>  get_sector_tx_steering_angles() override;
+    xt::xtensor<size_t, 1>                              get_sector_beam_numbers() override;
+    xt::xtensor<float, 1>                               get_sector_tx_time_delays() override;
+    xt::xtensor<float, 1>                               get_sector_tx_steering_angles() override;
     std::vector<navigation::datastructures::SensorPose> get_sector_tx_offsets() override;
     navigation::datastructures::SensorPose              get_rx_offsets() override;
 
@@ -127,10 +127,11 @@ class MBESRawDetectionData : public I_MBESRawDetectionInfos
         const pingtools::BeamSelection& bs) override;
     xt::xtensor<float, 1> get_soundings_rx_steering_angles(
         const pingtools::BeamSelection& bs) override;
-    xt::xtensor<size_t, 1> get_soundings_sector_numbers(const pingtools::BeamSelection& bs) override;
+    xt::xtensor<size_t, 1> get_soundings_sector_numbers(
+        const pingtools::BeamSelection& bs) override;
 
     // --------------------------- feature queries ----------------------------------
-    bool has_ref_pingtime() const override { return _ref_pingtime.has_value(); }
+    bool has_ref_ping_timestamp() const override { return _ref_ping_timestamp.has_value(); }
     bool has_ref_pose() const override { return _ref_pose.has_value(); }
     bool has_surface_sound_speed() const override { return _surface_sound_speed.has_value(); }
     bool has_sector_beam_numbers() const override { return _sector_beam_numbers.has_value(); }

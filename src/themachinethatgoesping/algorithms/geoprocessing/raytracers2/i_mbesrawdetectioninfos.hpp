@@ -87,7 +87,7 @@ class I_MBESRawDetectionInfos
      *        Equal to the tx time for a single sector transmission.
      * @return double
      */
-    virtual double get_ref_pingtime();
+    virtual double get_ref_ping_timestamp() const;
 
     /**
      * @brief Reference pose that soundings generated from this transmission are referenced to.
@@ -222,7 +222,7 @@ class I_MBESRawDetectionInfos
     // Return true if the corresponding getter can be called without throwing. Default is false;
     // concrete classes (e.g. MBESRawDetectionData or a ping class that implements the interface)
     // override the ones they provide.
-    virtual bool has_ref_pingtime() const;
+    virtual bool has_ref_ping_timestamp() const;
     virtual bool has_ref_pose() const;
     virtual bool has_surface_sound_speed() const;
     virtual bool has_sector_beam_numbers() const;

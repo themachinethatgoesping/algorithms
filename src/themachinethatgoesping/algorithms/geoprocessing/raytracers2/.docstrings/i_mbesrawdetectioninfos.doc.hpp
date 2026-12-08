@@ -1,4 +1,4 @@
-//sourcehash: fbeb1dd47d5e9abdb938c6418c4ba401cbb27aa574072a757c89d26610d179d1
+//sourcehash: 932423a8899d8fdef188c80bfc37fd9a28023989641cc80411ecae3232445cd6
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -121,7 +121,7 @@ Returns:
 
 )doc";
 
-static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_I_MBESRawDetectionInfos_get_ref_pingtime =
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_I_MBESRawDetectionInfos_get_ref_ping_timestamp =
 R"doc(Reference ping time of the transmission (unix timestamp in seconds).
 
 Equal to the tx time for a single sector transmission.
@@ -285,7 +285,7 @@ Returns:
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_I_MBESRawDetectionInfos_has_number_of_soundings = R"doc()doc";
 
-static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_I_MBESRawDetectionInfos_has_ref_pingtime = R"doc()doc";
+static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_I_MBESRawDetectionInfos_has_ref_ping_timestamp = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_algorithms_geoprocessing_raytracers2_I_MBESRawDetectionInfos_has_ref_pose = R"doc()doc";
 

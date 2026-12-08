@@ -18,7 +18,7 @@ namespace {
 MBESRawDetectionData make_example()
 {
     MBESRawDetectionData data;
-    data.set_ref_pingtime(1234567.5);
+    data.set_ref_ping_timestamp(1234567.5);
     data.set_ref_pose(SensorPose("ref", 0.1f, 0.2f, 0.3f, 10.f, 1.f, 2.f));
     data.set_surface_sound_speed(1500.f);
 
@@ -44,7 +44,7 @@ TEST_CASE("MBESRawDetectionData should store and return data", TESTTAG)
 
     SECTION("getters return stored values")
     {
-        CHECK(data.get_ref_pingtime() == Catch::Approx(1234567.5));
+        CHECK(data.get_ref_ping_timestamp() == Catch::Approx(1234567.5));
         CHECK(data.get_surface_sound_speed() == Catch::Approx(1500.f));
         CHECK(data.get_number_of_sectors() == 2);
         CHECK(data.get_number_of_soundings() == 4);
@@ -53,11 +53,11 @@ TEST_CASE("MBESRawDetectionData should store and return data", TESTTAG)
 
     SECTION("has_ reflects availability")
     {
-        CHECK(data.has_ref_pingtime());
+        CHECK(data.has_ref_ping_timestamp());
         CHECK(data.has_soundings_two_way_travel_times());
 
         MBESRawDetectionData empty;
-        CHECK_FALSE(empty.has_ref_pingtime());
+        CHECK_FALSE(empty.has_ref_ping_timestamp());
         CHECK_FALSE(empty.has_soundings_two_way_travel_times());
     }
 
@@ -127,6 +127,6 @@ TEST_CASE("MBESRawDetectionData get_mbesrawdetectiondata / get_mbesrawdetectioni
 
     // incomplete data must throw a clear exception
     MBESRawDetectionData incomplete;
-    incomplete.set_ref_pingtime(1.0);
+    incomplete.set_ref_ping_timestamp(1.0);
     CHECK_THROWS(incomplete.get_mbesrawdetectiondata());
 }
