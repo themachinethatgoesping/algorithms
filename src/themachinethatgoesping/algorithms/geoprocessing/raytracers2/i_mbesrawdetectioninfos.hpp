@@ -95,7 +95,7 @@ class I_MBESRawDetectionInfos
      *        coordinate system.
      * @return navigation::datastructures::SensorPose
      */
-    virtual navigation::datastructures::SensorPose get_ref_pose();
+    virtual navigation::datastructures::SensorPose get_ref_pose() const;
 
     /**
      * @brief Sound speed at the transducer face (m/s), used to convert steering angles to
@@ -127,13 +127,13 @@ class I_MBESRawDetectionInfos
      * @brief Transmit transducer offset/pose for each sector.
      * @return std::vector<navigation::datastructures::SensorPose>
      */
-    virtual std::vector<navigation::datastructures::SensorPose> get_sector_tx_offsets();
+    virtual std::vector<navigation::datastructures::SensorPose> get_sector_tx_offsets() const;
 
     /**
      * @brief Receive transducer offset/pose (common to all soundings of this transmission).
      * @return navigation::datastructures::SensorPose
      */
-    virtual navigation::datastructures::SensorPose get_rx_offsets();
+    virtual navigation::datastructures::SensorPose get_rx_offsets() const;
 
     /**
      * @brief Number of transmit sectors in this transmission (derived from get_sector_beam_numbers).

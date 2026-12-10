@@ -113,14 +113,14 @@ class MBESRawDetectionData : public I_MBESRawDetectionInfos
     using I_MBESRawDetectionInfos::get_soundings_two_way_travel_times;
 
     double                                 get_ref_ping_timestamp() const override;
-    navigation::datastructures::SensorPose get_ref_pose() override;
+    navigation::datastructures::SensorPose get_ref_pose() const override;
     float                                  get_surface_sound_speed() override;
 
     xt::xtensor<size_t, 1>                              get_sector_beam_numbers() override;
     xt::xtensor<float, 1>                               get_sector_tx_time_delays() override;
     xt::xtensor<float, 1>                               get_sector_tx_steering_angles() override;
-    std::vector<navigation::datastructures::SensorPose> get_sector_tx_offsets() override;
-    navigation::datastructures::SensorPose              get_rx_offsets() override;
+    std::vector<navigation::datastructures::SensorPose> get_sector_tx_offsets() const override;
+    navigation::datastructures::SensorPose              get_rx_offsets() const override;
 
     size_t                get_number_of_soundings() override;
     xt::xtensor<float, 1> get_soundings_two_way_travel_times(

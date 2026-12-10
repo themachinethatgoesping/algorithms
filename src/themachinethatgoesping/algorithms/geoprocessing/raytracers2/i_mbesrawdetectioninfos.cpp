@@ -33,7 +33,7 @@ double I_MBESRawDetectionInfos::get_ref_ping_timestamp() const
     throw_not_implemented(__func__);
 }
 
-navigation::datastructures::SensorPose I_MBESRawDetectionInfos::get_ref_pose()
+navigation::datastructures::SensorPose I_MBESRawDetectionInfos::get_ref_pose() const
 {
     throw_not_implemented(__func__);
 }
@@ -59,12 +59,12 @@ xt::xtensor<float, 1> I_MBESRawDetectionInfos::get_sector_tx_steering_angles()
     throw_not_implemented(__func__);
 }
 
-std::vector<navigation::datastructures::SensorPose> I_MBESRawDetectionInfos::get_sector_tx_offsets()
+std::vector<navigation::datastructures::SensorPose> I_MBESRawDetectionInfos::get_sector_tx_offsets() const
 {
     throw_not_implemented(__func__);
 }
 
-navigation::datastructures::SensorPose I_MBESRawDetectionInfos::get_rx_offsets()
+navigation::datastructures::SensorPose I_MBESRawDetectionInfos::get_rx_offsets() const
 {
     throw_not_implemented(__func__);
 }
